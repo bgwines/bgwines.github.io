@@ -81,6 +81,7 @@ I've lived in California since 2007 and spend most of my spare time in the Sierr
     * _North Palisade, U-notch_
     * _The Juggernaut, Cyttorak (c2c)_
     * _Mt. Whitney, E buttress_
+    * _Temple Crag, Venusian Blind_
     * _Bear Creek Spire, N arête_
     * _Mt. Humphreys, E arête_
     * _Mt. Emerson, Waterfall Route_

@@ -74,6 +74,7 @@ I've lived in California since 2007 and spend most of my spare time in the Sierr
     * _Tuolomne Alpine Triple Crown: North Peak, NW ridge -> Mt. Conness, N ridge -> Mt. Conness, W ridge_
     * _Tuolomne Triple Crown: Tenaya Peak -> Matthes Crest -> Cathedral Peak_
     * _Regge Pole, Free Radical_
+    * _Ruby Peak, N Ridge_
     * _Incredible Hulk, Astrohulk_
     * _Incredible Hulk, The Polish Route_
     * _Incredible Hulk, Yggdrasil / Red Dihedral_

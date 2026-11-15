@@ -56,52 +56,64 @@ I've lived in California since 2007 and spend most of my spare time in the Sierr
     * [_The Miter, Janitorial Service (II 5.11a 600' 6 pitches)_](https://www.mountainproject.com/route/201552144/janitorial-service) with Steph Abegg
 * Sierra Nevada:
     * [_Full Evolution Crest Traverse (south to north)_ (exited Lamarck Col)](https://www.mountainproject.com/forum/topic/201280854/full-evolution-crest-attempt-july-2025)
-    * _Evolution Traverse_ (to Mt. Wallace in a day)
+    * _Evolution Traverse_ (2x) (to Mt. Wallace in a day)
     * _Keeler Needle, Harding Route (direct finish)_ (c2c)
     * _Thunderbolt–Sill Traverse_ (c2c)
-    * _Lone Pine Peak, full N ridge_ (14h c2c)
     * _Lone Pine Peak, full NE ridge_ (c2c)
+    * _Lone Pine Peak, full N ridge_ (14h c2c)
+    * _Lone Pine Peak, N ridge_ (2x)
     * _Temple Crag, Dark Star_ (15h c2c)
-    * _Temple Crag, Sun Ribbon arête_ (13h c2c)
+    * _Temple Crag, Sun Ribbon arête_ (3x) (13h c2c)
     * _Incredible Hulk, The Venturi Effect_
-    * _Incredible Hulk, Blowhard_ (c2c)
+    * _Incredible Hulk, Blowhard_ (2x) (c2c)
     * _Bubbs Creek Wall, The Sensei_
     * _Mt. Chamberlin, The Sword in the Stone_
-    * _Trapezoid Peak, Harvest Time_
-    * _Merriam Peak, Direct N buttress_ (c2c)
+    * _Merriam Peak, Direct N buttress_ (2x) (c2c)
     * _Mt. Conness, Harding Route_ (14h c2c)
     * _Mt. Russell, Mithril Dihedral -> Fishhook Arête -> East Ridge_
     * _Tuolomne Alpine Triple Crown: North Peak, NW ridge -> Mt. Conness, N ridge -> Mt. Conness, W ridge_
     * _Tuolomne Triple Crown: Tenaya Peak -> Matthes Crest -> Cathedral Peak_
+    * _Trapezoid Peak, Harvest Time_
     * _Regge Pole, Free Radical_
     * _Ruby Peak, N Ridge_
+    * _Mt. Goode, N Buttress Deluxe_ (c2c)
     * _Incredible Hulk, Astrohulk_
+    * _Incredible Hulk, Sunspot Dihedral_ (c2c)
     * _Incredible Hulk, The Polish Route_
     * _Incredible Hulk, Yggdrasil / Red Dihedral_
     * _Clyde Minaret, SE face_
-    * _North Palisade, U-notch_
+    * _North Palisade, U-notch couloir_
     * _The Juggernaut, Cyttorak (c2c)_
-    * _Mt. Whitney, E buttress_
+    * _Mt. Whitney, E buttress_ (2x)
     * _Temple Crag, Venusian Blind_
-    * _Bear Creek Spire, N arête_
     * _Mt. Humphreys, E arête_
+    * _North Peak, North Couloir_ (2x)
+    * _North Peak, Middle Couloir_
+    * _Bear Creek Spire, N arête_
+    * _Ellery Ridges, The Backbone_
+    * _Ellery Ridges, Central Ellery Ridge_ (2x)
+    * _Mt. Conness, W ridge_ (3x)
+    * _Mt. Conness, N ridge_ (3x)
     * _Mt. Emerson, Waterfall Route_
 * Yosemite:
-    * _Ribbon Falls Wall, Golden Corners_
+    * _Ribbon Falls Wall, Golden Corners_ (5x)
     * _Lost Brother, Wayward Son_
     * _The Rostrum, Resurrection_
     * _Liberty Cap, Scarface (Free)_
+    * _Fifi Buttress, The Final Frontier)
     * _Washington Column, Astroman_
-    * _Lost Arrow Spire, Lost Arrow Spire Direct_
+    * _Lost Arrow Spire, Lost Arrow Spire Direct_ (2x)
     * _Washington Column, The Prow_
-    * _The Rostrum, North face_
+    * _The Rostrum, North face_ (2x)
     * _Sentinel Rock, Steck-Salathé_
     * _Clouds Rest, My Favorite Things_
     * _North Dome, Crest Jewel_ (via _Royal Arches_)
     * _Washington Column, South Face_ (c2c)
+    * _Fifi Buttress, Voyager_
 * elsewhere:
     * _Colchuck Peak, N Buttress Couloir_
     * _Mt. Shasta, Hotlum Glacier_ (via _N Ice Gully_)
+    * _Mt. Shasta, Green Butte Ridge_
     * _Mt. Stuart, Direct N Ridge_
 
 ## <span style="color:green">Other</span>

@@ -73,14 +73,14 @@ I've lived in California since 2007 and spend most of my spare time in the Sierr
     * _Mt. Russell, Mithril Dihedral -> Fishhook Arête -> East Ridge_
     * _Tuolomne Alpine Triple Crown: North Peak, NW ridge -> Mt. Conness, N ridge -> Mt. Conness, W ridge_
     * _Tuolomne Triple Crown: Tenaya Peak -> Matthes Crest -> Cathedral Peak_
-    * _Trapezoid Peak, Harvest Time_
-    * _Regge Pole, Free Radical_
-    * _Ruby Peak, N Ridge_
+    * _Trapezoid Peak, Harvest Time_ (c2c)
+    * _Regge Pole, Free Radical_ (c2c)
+    * _Ruby Peak, N Ridge_ (c2c)
     * _Mt. Goode, N Buttress Deluxe_ (c2c)
     * _Incredible Hulk, Astrohulk_
     * _Incredible Hulk, Sunspot Dihedral_ (c2c)
     * _Incredible Hulk, The Polish Route_
-    * _Incredible Hulk, Yggdrasil / Red Dihedral_
+    * _Incredible Hulk, Red Dihedral_
     * _Clyde Minaret, SE face_
     * _North Palisade, U-notch couloir_
     * _The Juggernaut, Cyttorak (c2c)_

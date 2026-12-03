@@ -104,7 +104,6 @@ I've lived in California since 2007 and spend most of my spare time in the Sierr
     * _Washington Column, Astroman_
     * _Lost Arrow Spire, Lost Arrow Spire Direct_ (2x)
     * _Washington Column, The Prow_
-    * _The Rostrum, Resurrection_
     * _The Rostrum, North face_ (2x)
     * _Sentinel Rock, Steck-Salathé_
     * _Clouds Rest, My Favorite Things_
